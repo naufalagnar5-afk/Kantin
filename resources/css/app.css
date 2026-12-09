@@ -1,0 +1,50 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+    --canvas: 247 249 246;
+    --brand-50: 242 247 243;
+    --brand-100: 227 238 230;
+    --brand-200: 200 221 206;
+    --brand-300: 157 193 169;
+    --brand-400: 111 162 131;
+    --brand-500: 74 132 99;
+    --brand-600: 55 107 78;
+    --brand-700: 44 86 64;
+    --brand-800: 35 68 51;
+    --brand-900: 26 51 38;
+}
+
+@keyframes gambar-centang { to { stroke-dashoffset: 0; } }
+
+/* Ukuran font: semua ukuran Tailwind berbasis rem, jadi cukup ubah root. */
+html[data-fs='besar'] { font-size: 18px; }
+html[data-fs='sangat-besar'] { font-size: 20px; }
+
+/* Mode gelap */
+html.dark { color-scheme: dark; }
+.dark {
+    --canvas: 15 23 19;
+    --brand-50: 22 33 27;
+    --brand-100: 30 45 37;
+    --brand-200: 45 68 56;
+    --brand-300: 74 112 89;
+    --brand-800: 191 224 202;
+    --brand-900: 230 242 234;
+}
+.dark .bg-white { background-color: rgb(24 36 30); }
+.dark .bg-white\/85 { background-color: rgb(24 36 30 / 0.85); }
+.dark .bg-white\/90 { background-color: rgb(24 36 30 / 0.9); }
+.dark .bg-white\/75 { background-color: rgb(24 36 30 / 0.75); }
+.dark .text-brand-700 { color: rgb(157 193 169); }
+.dark .text-brand-700\/70 { color: rgb(157 193 169 / 0.8); }
+.dark .text-brand-600 { color: rgb(111 162 131); }
+.dark .text-black { color: rgb(229 231 235); }
+.dark .text-gray-500, .dark .text-gray-600 { color: rgb(156 163 175); }
+.dark input[type='text'], .dark input[type='search'], .dark input[type='number'],
+.dark input[type='password'], .dark input[type='tel'], .dark input[type='email'],
+.dark textarea, .dark select {
+    background-color: rgb(24 36 30);
+    color: rgb(230 242 234);
+}
